@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://nnccreativity.in/sitemap.xml
+Sitemap: https://nnccreativity.in/image-sitemap.xml
