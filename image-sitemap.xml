@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://nnccreativity.in/</loc>
+    <image:image>
+      <image:loc>https://nnccreativity.in/assets/nnc-creativity-logo.webp</image:loc>
+      <image:title>NNC Creativity graphic and packaging design logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nnccreativity.in/assets/nnc-hero-portrait.png</image:loc>
+      <image:title>Designer behind NNC Creativity in Bengaluru</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nnccreativity.in/assets/portfolio-01.webp</image:loc>
+      <image:title>Fun Wheels Snacks snack pouch packaging design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nnccreativity.in/assets/portfolio-02.webp</image:loc>
+      <image:title>Rajahamsa Gold Chakki Atta food packaging design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nnccreativity.in/assets/portfolio-03.webp</image:loc>
+      <image:title>Jawari Mane Masala Khara spice pouch packaging design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nnccreativity.in/assets/portfolio-04.webp</image:loc>
+      <image:title>Times Premium Incense Sticks box packaging design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nnccreativity.in/assets/portfolio-05.webp</image:loc>
+      <image:title>Ayraa Black Pepper Powder spice pouch design</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nnccreativity.in/assets/portfolio-06.webp</image:loc>
+      <image:title>Herbal Hair Oil bottle label design</image:title>
+    </image:image>
+  </url>
+</urlset>
