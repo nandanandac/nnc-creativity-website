@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://glistening-stroopwafel-761820.netlify.app/sitemap.xml
+Sitemap: https://nnccreativity.in/sitemap.xml
