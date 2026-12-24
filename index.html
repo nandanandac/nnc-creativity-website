@@ -261,9 +261,9 @@ dialog .btns{margin-top:18px}
 .nv{position:absolute;top:44%;z-index:5;translate:0 -50%;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(13,11,36,.78);backdrop-filter:blur(6px);font-size:26px;line-height:1;transition:background .2s,transform .2s}
 .nv:hover{background:var(--m);transform:scale(1.1)}.prv{left:max(12px,calc(50% - 330px))}.nxt{right:max(12px,calc(50% - 330px))}
 .dts{display:flex;gap:8px;justify-content:center;align-items:center;margin-top:6px}
-.dt{height:8px;width:8px;border-radius:99px;border:0;background:var(--ink3);padding:0;overflow:hidden;transition:width .5s,background .3s}
-.dt i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--c),var(--m),var(--y))}
-.dt.on{width:56px}.dt.on i{animation:fillb var(--ms,4.8s) linear forwards}@keyframes fillb{to{width:100%}}
+.dt{height:24px;width:24px;display:grid;place-items:center;border-radius:99px;border:0;background:transparent;padding:0;overflow:hidden;transition:width .5s,background .3s}
+.dt i{display:block;height:8px;width:8px;border-radius:99px;background:var(--ink3);transition:width .5s,background .3s}
+.dt.on{width:56px}.dt.on i{height:8px;border-radius:99px;animation:fillb var(--ms,4.8s) linear forwards}@keyframes fillb{to{width:100%}}
 .show:hover~.dts .dt i,.show:focus-within~.dts .dt i,.dts.hold .dt i,.dts:hover .dt i{animation-play-state:paused}
 @media(max-width:860px){.nv{width:40px;height:40px;font-size:22px}.prv{left:8px}.nxt{right:8px}.sl h3{font-size:21px}.mini{padding:8px 12px}.rail{gap:16px}.sl .cap{padding:14px 16px}.sl .pic{padding:16px}}
 
@@ -350,6 +350,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a class="quote" href="https://wa.me/918147508133?text=Hello%20NNC%20Creativity%2C%20I%20would%20like%20a%20design%20quote.">Get a Quote</a>
 </nav>
 
+<main id="main">
 <header class="hero" id="top">
   <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
   <div class="copy">
@@ -465,6 +466,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div id="fq"></div>
 </section>
 
+</main>
+
 <footer class="finale" id="contact">
   <h2>Let’s work together</h2>
   <p class="sub">Send your product details, design requirements and preferred style. Contact NNC Creativity to discuss your graphic design, packaging or Photoshop editing project and pricing.</p>
@@ -479,7 +482,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </footer>
 <footer class="end"><b>NNC Creativity</b>: Creative Designs That Make Your Brand Stand Out!<br>Serving clients across India · © 2026 NNC Creativity</footer>
 
-<a class="fab" href="https://wa.me/918147508133?text=Hello%20NNC%20Creativity%2C%20I%20would%20like%20to%20chat%20about%20a%20design." aria-label="Chat on WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>Chat with us</a>
+<a class="fab" href="https://wa.me/918147508133?text=Hello%20NNC%20Creativity%2C%20I%20would%20like%20to%20chat%20about%20a%20design." aria-label="Chat with us on WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>Chat with us</a>
 <dialog id="dlg"><button class="x" aria-label="Close" id="x">×</button><h3 id="dt"></h3><p id="dp"></p><div id="di"></div><div class="btns"><a class="btn b-y" id="dwa" href="#">I want a design like this</a></div></dialog>
 
 <script>
