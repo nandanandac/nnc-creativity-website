@@ -1,35 +1,56 @@
-/* NNC Creativity — lightweight seasonal festival accents */
-:root[data-festival="sankranti"]{--c:#e6a83c;--m:#b66b32;--y:#ffe29a}
-:root[data-festival="republic-day"]{--c:#f28b35;--m:#268a57;--y:#f4f0e6}
-:root[data-festival="shivaratri"]{--c:#9b8bd8;--m:#6578bd;--y:#e8d7ff}
-:root[data-festival="eid"]{--c:#69b99a;--m:#b9a1df;--y:#e6d39a}
-:root[data-festival="holi"]{--c:#f18bba;--m:#8c83dc;--y:#f2bd4b}
-:root[data-festival="ugadi"]{--c:#75ae68;--m:#e2ae48;--y:#f2dca0}
-:root[data-festival="independence-day"]{--c:#ed9950;--m:#4d9a70;--y:#f5eee0}
-:root[data-festival="raksha-bandhan"]{--c:#d79a54;--m:#b77ca9;--y:#f0dca5}
-:root[data-festival="janmashtami"]{--c:#73a9dc;--m:#d6a74b;--y:#f2df9c}
-:root[data-festival="ganesh-chaturthi"]{--c:#e68b42;--m:#b96d48;--y:#f2d18b}
-:root[data-festival="dussehra"]{--c:#d98a45;--m:#a94d43;--y:#f0c66b}
-:root[data-festival="diwali"]{--c:#e9b64f;--m:#db784b;--y:#ffe4a0}
-:root[data-festival="christmas"]{--c:#5ca77a;--m:#bd6262;--y:#e9d9a1}
-:root[data-festival="new-year"]{--c:#a99ae5;--m:#e2a8c8;--y:#f0d78d}
-
-#nnc-festival-greeting{
- position:fixed;z-index:10020;top:76px;right:clamp(12px,3vw,34px);
- display:flex;align-items:center;gap:10px;max-width:min(340px,calc(100vw - 24px));
- padding:10px 13px;border:1px solid color-mix(in srgb,var(--c,#12d6f5) 45%,transparent);
- border-radius:12px;background:rgba(18,16,43,.94);color:#f7f4ff;
- box-shadow:0 10px 32px rgba(0,0,0,.18);backdrop-filter:blur(12px);
- font:500 12px/1.35 var(--body,system-ui,sans-serif);
- animation:nnc-festival-in .45s ease-out both
-}
-#nnc-festival-greeting .nnc-festival-mark{font-size:20px;line-height:1}
+/* NNC Creativity — full-page automatic festival experience */
+:root[data-festival="sankranti"]{--c:#f4b942;--m:#df7436;--y:#ffe8a3;--festival-glow:rgba(244,185,66,.22)}
+:root[data-festival="republic-day"]{--c:#f28b35;--m:#319b69;--y:#fff0d5;--festival-glow:rgba(242,139,53,.2)}
+:root[data-festival="shivaratri"]{--c:#a99ae8;--m:#687ec5;--y:#e8ddff;--festival-glow:rgba(169,154,232,.22)}
+:root[data-festival="eid"]{--c:#70c6a3;--m:#b9a1df;--y:#f0d995;--festival-glow:rgba(112,198,163,.2)}
+:root[data-festival="holi"]{--c:#ff8fbd;--m:#9586ef;--y:#ffd15a;--festival-glow:rgba(255,143,189,.24)}
+:root[data-festival="ugadi"]{--c:#83bd70;--m:#e6b44d;--y:#f5e2a4;--festival-glow:rgba(131,189,112,.2)}
+:root[data-festival="independence-day"]{--c:#f49a4d;--m:#4ca77b;--y:#f5eee0;--festival-glow:rgba(244,154,77,.2)}
+:root[data-festival="raksha-bandhan"]{--c:#e0a85e;--m:#bd82b5;--y:#f6dfa8;--festival-glow:rgba(224,168,94,.2)}
+:root[data-festival="janmashtami"]{--c:#79b6eb;--m:#d9ae51;--y:#f4e2a4;--festival-glow:rgba(121,182,235,.2)}
+:root[data-festival="ganesh-chaturthi"]{--c:#ef984b;--m:#c66e4b;--y:#f8d99a;--festival-glow:rgba(239,152,75,.22)}
+:root[data-festival="dussehra"]{--c:#e49a4b;--m:#b95449;--y:#f5d27a;--festival-glow:rgba(228,154,75,.2)}
+:root[data-festival="diwali"]{--c:#f5c45c;--m:#e17a4f;--y:#ffe9a8;--festival-glow:rgba(245,196,92,.25)}
+:root[data-festival="christmas"]{--c:#70c58c;--m:#d66c75;--y:#f3e2ad;--festival-glow:rgba(112,197,140,.22)}
+:root[data-festival="new-year"]{--c:#b4a5f4;--m:#ee9fc9;--y:#f8df8b;--festival-glow:rgba(180,165,244,.22)}
+:root[data-festival] body{background:radial-gradient(ellipse at 12% 18%,var(--festival-glow),transparent 35%),radial-gradient(ellipse at 88% 44%,color-mix(in srgb,var(--m) 15%,transparent),transparent 38%),var(--ink)}
+:root[data-festival] .hero{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.11) 1.3px,transparent 1.6px) 0 0/22px 22px,radial-gradient(ellipse at 78% 62%,color-mix(in srgb,var(--m) 65%,#1b123d),transparent 60%),radial-gradient(ellipse at 12% 20%,var(--festival-glow),transparent 55%),var(--ink)}
+:root[data-festival] .hero .disc{background:linear-gradient(145deg,var(--y),var(--m) 48%,var(--c));box-shadow:0 0 100px var(--festival-glow),0 0 45px color-mix(in srgb,var(--m) 35%,transparent)}
+:root[data-festival] .hero .ring{filter:drop-shadow(0 0 12px var(--c))}
+:root[data-festival] .hero .tag{background:color-mix(in srgb,var(--c) 17%,var(--ink2));border-color:color-mix(in srgb,var(--c) 55%,transparent);color:var(--y)}
+:root[data-festival] .band{background:linear-gradient(100deg,var(--y),var(--c),var(--m));box-shadow:0 12px 36px var(--festival-glow)}
+:root[data-festival] .band.alt{background:linear-gradient(100deg,var(--m),var(--c),var(--y))}
+:root[data-festival] .svc,:root[data-festival] .step,:root[data-festival] .plan{border-color:color-mix(in srgb,var(--k,var(--c)) 32%,rgba(255,255,255,.12));box-shadow:0 14px 38px rgba(0,0,0,.14),inset 0 1px rgba(255,255,255,.035)}
+:root[data-festival] .svc:before{width:100%;opacity:.82;background:linear-gradient(90deg,var(--c),var(--m),var(--y))}
+:root[data-festival] .svc:hover,:root[data-festival] .step:hover{box-shadow:0 18px 48px var(--festival-glow);border-color:var(--y)}
+:root[data-festival] .studio,:root[data-festival] .finder{border-color:color-mix(in srgb,var(--c) 45%,rgba(255,255,255,.1));box-shadow:0 22px 70px var(--festival-glow)}
+:root[data-festival] .plan:before{background:linear-gradient(90deg,var(--c),var(--m),var(--y))}
+:root[data-festival] .step i{background:linear-gradient(135deg,var(--y),var(--c));box-shadow:0 8px 24px var(--festival-glow)}
+:root[data-festival] .finale{background:radial-gradient(ellipse at 50% 0,var(--festival-glow),transparent 62%),var(--ink2)}
+:root[data-festival] .finale .btn{background:linear-gradient(110deg,var(--y),var(--c));color:var(--ink);box-shadow:0 10px 30px var(--festival-glow)}
+:root[data-festival] .nameplate{border-left-color:var(--y);box-shadow:0 10px 35px var(--festival-glow)}
+:root[data-festival] .hero h1 span{animation-duration:1s}
+:root[data-festival] .rv{transition-duration:1s}
+:root[data-festival] .hero:before{content:"";position:absolute;z-index:0;right:4%;top:13%;width:clamp(150px,23vw,330px);aspect-ratio:1;border:1px solid color-mix(in srgb,var(--y) 42%,transparent);border-radius:50%;box-shadow:0 0 0 18px color-mix(in srgb,var(--c) 6%,transparent),0 0 0 42px color-mix(in srgb,var(--m) 5%,transparent),0 0 75px var(--festival-glow);animation:nnc-orbit 24s linear infinite;pointer-events:none}
+:root[data-festival] .hero:after{content:"";position:absolute;z-index:0;right:9%;top:20%;width:clamp(105px,15vw,210px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 50%,var(--y) 0 2%,transparent 3% 12%,color-mix(in srgb,var(--c) 30%,transparent) 13% 14%,transparent 15% 28%,color-mix(in srgb,var(--m) 32%,transparent) 29% 30%,transparent 31%);opacity:.65;animation:nnc-pulse 5s ease-in-out infinite;pointer-events:none}
+:root[data-festival="sankranti"] .hero:after{content:"☀";display:grid;place-items:center;color:var(--y);font-size:clamp(80px,13vw,180px);background:none}
+:root[data-festival="republic-day"] .hero:after,:root[data-festival="independence-day"] .hero:after{content:"✦";display:grid;place-items:center;color:var(--y);font-size:clamp(90px,13vw,180px);background:none}
+:root[data-festival="shivaratri"] .hero:after,:root[data-festival="eid"] .hero:after{content:"☾";display:grid;place-items:center;color:var(--y);font-size:clamp(100px,14vw,190px);background:none}
+:root[data-festival="holi"] .hero:after{content:"✿";display:grid;place-items:center;color:var(--y);font-size:clamp(100px,14vw,190px);background:none}
+:root[data-festival="ugadi"] .hero:after,:root[data-festival="raksha-bandhan"] .hero:after,:root[data-festival="ganesh-chaturthi"] .hero:after{content:"✺";display:grid;place-items:center;color:var(--y);font-size:clamp(90px,13vw,180px);background:none}
+:root[data-festival="janmashtami"] .hero:after{content:"♫";display:grid;place-items:center;color:var(--y);font-size:clamp(100px,14vw,190px);background:none}
+:root[data-festival="dussehra"] .hero:after{content:"✹";display:grid;place-items:center;color:var(--y);font-size:clamp(100px,14vw,190px);background:none}
+:root[data-festival="diwali"] .hero:after{content:"✧";display:grid;place-items:center;color:var(--y);font-size:clamp(120px,16vw,220px);background:none}
+:root[data-festival="christmas"] .hero:after{content:"❄";display:grid;place-items:center;color:var(--y);font-size:clamp(100px,14vw,190px);background:none}
+:root[data-festival="new-year"] .hero:after{content:"✦";display:grid;place-items:center;color:var(--y);font-size:clamp(100px,14vw,190px);background:none}
+@keyframes nnc-orbit{to{rotate:360deg}}@keyframes nnc-pulse{50%{scale:1.08;opacity:.9}}
+#nnc-festival-greeting{position:fixed;z-index:10020;top:76px;right:clamp(12px,3vw,34px);display:flex;align-items:center;gap:10px;max-width:min(365px,calc(100vw - 24px));padding:11px 14px;border:1px solid color-mix(in srgb,var(--c,#12d6f5) 55%,transparent);border-radius:15px;background:rgba(18,16,43,.94);color:#f7f4ff;box-shadow:0 12px 38px rgba(0,0,0,.28),0 0 30px var(--festival-glow,rgba(18,214,245,.12));backdrop-filter:blur(14px);font:500 12px/1.4 var(--body,system-ui,sans-serif);animation:nnc-festival-in .55s cubic-bezier(.2,.8,.2,1) both}
+#nnc-festival-greeting .nnc-festival-mark{font-size:25px;line-height:1;flex:none}
 #nnc-festival-greeting .nnc-festival-copy{min-width:0}
-#nnc-festival-greeting strong{display:block;color:var(--y,#ffd426);font-size:13px;letter-spacing:.01em}
+#nnc-festival-greeting strong{display:block;color:var(--y,#ffd426);font-size:13px;letter-spacing:.04em}
+#nnc-festival-greeting small{display:block;color:#c9c6e6;font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:2px}
 #nnc-festival-greeting button{flex:none;border:0;background:transparent;color:#c9c6e6;font-size:19px;line-height:1;padding:0 2px}
 #nnc-festival-greeting button:hover{color:#fff}
-@keyframes nnc-festival-in{from{opacity:0;translate:0 -6px}to{opacity:1;translate:0 0}}
-@media(max-width:600px){
- #nnc-festival-greeting{top:68px;right:10px;padding:8px 10px;max-width:calc(100vw - 20px)}
-}
-@media(prefers-reduced-motion:reduce){#nnc-festival-greeting{animation:none}}
+@keyframes nnc-festival-in{from{opacity:0;translate:0 -12px;scale:.96}to{opacity:1;translate:0 0;scale:1}}
+@media(max-width:600px){#nnc-festival-greeting{top:68px;right:10px;padding:8px 10px;max-width:calc(100vw - 20px)}:root[data-festival] .hero:before{right:-15%;top:10%}:root[data-festival] .hero:after{right:-5%;top:16%}}
+@media(prefers-reduced-motion:reduce){#nnc-festival-greeting,:root[data-festival] .hero:before,:root[data-festival] .hero:after{animation:none}:root[data-festival] .rv{transition:none}}
