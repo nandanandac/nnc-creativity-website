@@ -69,6 +69,12 @@
     }
     :root[data-festival] body { background: ${bg} !important; color: ${ink} !important; }
     :root[data-festival] h1, :root[data-festival] h2, :root[data-festival] h3 { color: ${main} !important; }
+    :root[data-festival] .btn:not(.alt), :root[data-festival] .quote,
+    :root[data-festival] .b-y, :root[data-festival] .step i {
+      color: #111827 !important;
+    }
+    :root[data-festival] .band { color: #111827 !important; }
+    :root[data-festival] .svc small { color: ${main} !important; }
     :root[data-festival] p, :root[data-festival] li, :root[data-festival] label,
     :root[data-festival] .sub, :root[data-festival] .facts,
     :root[data-festival] .svc p, :root[data-festival] .step p,
